@@ -1,0 +1,51 @@
+{
+  "name": "@oliversinz/german-finance-calculators",
+  "version": "0.1.0",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "description": "TypeScript calculators for compound interest, Tagesgeld, Festgeld and fixed-term instalment loans in EUR.",
+  "keywords": [
+    "typescript",
+    "personal-finance",
+    "german-finance",
+    "compound-interest",
+    "zinseszins",
+    "tagesgeld",
+    "festgeld",
+    "loan",
+    "ratenkredit"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/oliversinz/german-finance-calculators.git"
+  },
+  "homepage": "https://github.com/oliversinz/german-finance-calculators#readme",
+  "bugs": {
+    "url": "https://github.com/oliversinz/german-finance-calculators/issues"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist/*.js",
+    "dist/*.d.ts"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "test": "npm run build && node --test tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}
